@@ -20,7 +20,7 @@
         <mxCell id="awbcUPd3DnaDHaXbxS2p-2" value="初始化10*10地图，全为 .&amp;nbsp;" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=15;" vertex="1" parent="1">
           <mxGeometry x="400" y="30" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="awbcUPd3DnaDHaXbxS2p-4" value="输入起点(r,c),&lt;div&gt;障碍物m&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+        <mxCell id="awbcUPd3DnaDHaXbxS2p-4" value="输入起点(r,c),&lt;div style=&quot;font-size: 14px;&quot;&gt;障碍物m&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fontSize=14;" vertex="1" parent="1">
           <mxGeometry x="400" y="150" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
