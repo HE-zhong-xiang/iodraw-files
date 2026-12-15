@@ -1,0 +1,74 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) ioDraw.com/3.7.1 Chrome/124.0.6367.49 Electron/30.0.0 Safari/537.36" version="24.7.17">
+  <diagram name="第 1 页" id="QP_sDRl16WcTYRVEa-fG">
+    <mxGraphModel dx="1221" dy="812" grid="1" gridSize="15" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="awbcUPd3DnaDHaXbxS2p-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="awbcUPd3DnaDHaXbxS2p-1" target="awbcUPd3DnaDHaXbxS2p-2" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="380" y="70" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="awbcUPd3DnaDHaXbxS2p-1" value="开始" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;fontSize=25;" parent="1" vertex="1">
+          <mxGeometry x="170" y="30" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="awbcUPd3DnaDHaXbxS2p-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="awbcUPd3DnaDHaXbxS2p-2" target="awbcUPd3DnaDHaXbxS2p-4" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="awbcUPd3DnaDHaXbxS2p-2" value="初始化10*10地图，全为 .&amp;nbsp;" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=15;" parent="1" vertex="1">
+          <mxGeometry x="400" y="30" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="awbcUPd3DnaDHaXbxS2p-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="awbcUPd3DnaDHaXbxS2p-4" target="awbcUPd3DnaDHaXbxS2p-6" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="awbcUPd3DnaDHaXbxS2p-4" value="输入起点(r,c),&lt;div style=&quot;font-size: 14px;&quot;&gt;障碍物m&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fontSize=14;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="400" y="150" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="awbcUPd3DnaDHaXbxS2p-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="awbcUPd3DnaDHaXbxS2p-6" target="awbcUPd3DnaDHaXbxS2p-8" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="awbcUPd3DnaDHaXbxS2p-6" value="输入m组障碍坐标，标记 &#39; # &#39;" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="400" y="260" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="awbcUPd3DnaDHaXbxS2p-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="awbcUPd3DnaDHaXbxS2p-8" target="awbcUPd3DnaDHaXbxS2p-10" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="awbcUPd3DnaDHaXbxS2p-8" value="标记起点为 &#39; * &#39;&amp;nbsp;" style="rounded=0;html=1;fontSize=20;fontStyle=1;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="400" y="360" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="awbcUPd3DnaDHaXbxS2p-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="awbcUPd3DnaDHaXbxS2p-10" target="awbcUPd3DnaDHaXbxS2p-13" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="555" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="awbcUPd3DnaDHaXbxS2p-10" value="输入指令数n,m&lt;div style=&quot;font-size: 13px;&quot;&gt;个指令&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;labelBorderColor=none;fontStyle=1;fontSize=13;" parent="1" vertex="1">
+          <mxGeometry x="400" y="450" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="awbcUPd3DnaDHaXbxS2p-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="awbcUPd3DnaDHaXbxS2p-13" target="awbcUPd3DnaDHaXbxS2p-15" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="awbcUPd3DnaDHaXbxS2p-13" value="i=1，取第i条指令" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=18;" parent="1" vertex="1">
+          <mxGeometry x="400" y="547" width="120" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="awbcUPd3DnaDHaXbxS2p-22" value="是" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=20;fontStyle=1" parent="1" source="awbcUPd3DnaDHaXbxS2p-15" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="705" y="870" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="awbcUPd3DnaDHaXbxS2p-23" value="否，i++" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=20;fontStyle=1" parent="1" source="awbcUPd3DnaDHaXbxS2p-15" target="awbcUPd3DnaDHaXbxS2p-13" edge="1">
+          <mxGeometry x="-0.0467" y="-10" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="awbcUPd3DnaDHaXbxS2p-15" value="指令合法？(WASD)" style="rhombus;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="340" y="675" width="240" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="awbcUPd3DnaDHaXbxS2p-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="awbcUPd3DnaDHaXbxS2p-15" target="awbcUPd3DnaDHaXbxS2p-15" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
