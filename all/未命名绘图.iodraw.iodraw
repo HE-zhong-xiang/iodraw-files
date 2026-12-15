@@ -52,10 +52,13 @@
         <mxCell id="awbcUPd3DnaDHaXbxS2p-13" value="i=1，取第i条指令" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=18;" vertex="1" parent="1">
           <mxGeometry x="400" y="547" width="120" height="68" as="geometry" />
         </mxCell>
-        <mxCell id="awbcUPd3DnaDHaXbxS2p-22" value="是" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=22;" edge="1" parent="1" source="awbcUPd3DnaDHaXbxS2p-15">
+        <mxCell id="awbcUPd3DnaDHaXbxS2p-22" value="是" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=20;fontStyle=1" edge="1" parent="1" source="awbcUPd3DnaDHaXbxS2p-15">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="705" y="870" as="targetPoint" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="awbcUPd3DnaDHaXbxS2p-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="awbcUPd3DnaDHaXbxS2p-15" target="awbcUPd3DnaDHaXbxS2p-13">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="awbcUPd3DnaDHaXbxS2p-15" value="" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="340" y="675" width="240" height="105" as="geometry" />
