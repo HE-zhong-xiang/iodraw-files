@@ -29,11 +29,6 @@
         <mxCell id="awbcUPd3DnaDHaXbxS2p-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="awbcUPd3DnaDHaXbxS2p-6" target="awbcUPd3DnaDHaXbxS2p-8">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="awbcUPd3DnaDHaXbxS2p-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" edge="1" parent="1" source="awbcUPd3DnaDHaXbxS2p-6">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="585" y="285" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
         <mxCell id="awbcUPd3DnaDHaXbxS2p-6" value="输入m组障碍坐标，标记 &#39; # &#39;" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;" vertex="1" parent="1">
           <mxGeometry x="400" y="260" width="120" height="60" as="geometry" />
         </mxCell>
@@ -45,6 +40,9 @@
         </mxCell>
         <mxCell id="awbcUPd3DnaDHaXbxS2p-10" value="输入指令数n,m&lt;div style=&quot;font-size: 13px;&quot;&gt;个指令&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;labelBorderColor=none;fontStyle=1;fontSize=13;" vertex="1" parent="1">
           <mxGeometry x="400" y="480" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="awbcUPd3DnaDHaXbxS2p-13" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="570" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
