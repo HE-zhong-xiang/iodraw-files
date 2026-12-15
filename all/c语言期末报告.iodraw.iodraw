@@ -87,7 +87,7 @@
         <mxCell id="SBH_y2Kob7DESbsPLoYn-2" value="" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="377.5" y="860" width="165" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="SBH_y2Kob7DESbsPLoYn-6" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="SBH_y2Kob7DESbsPLoYn-6" value="移动，标记 &#39; * &#39;" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1" vertex="1" parent="1">
           <mxGeometry x="400" y="990" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
