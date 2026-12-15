@@ -58,8 +58,8 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="awbcUPd3DnaDHaXbxS2p-23" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;否，i++&lt;/div&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=20;fontStyle=1" edge="1" parent="1" source="awbcUPd3DnaDHaXbxS2p-15" target="awbcUPd3DnaDHaXbxS2p-13">
-          <mxGeometry x="-0.002" relative="1" as="geometry">
-            <mxPoint as="offset" />
+          <mxGeometry x="0.0751" y="5" relative="1" as="geometry">
+            <mxPoint y="1" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="awbcUPd3DnaDHaXbxS2p-15" value="指令合法？(WASD)" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
