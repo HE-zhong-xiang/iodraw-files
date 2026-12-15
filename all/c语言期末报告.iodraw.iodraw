@@ -76,7 +76,7 @@
         </mxCell>
         <mxCell id="SBH_y2Kob7DESbsPLoYn-4" value="是" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;fontSize=22;fontStyle=1" edge="1" parent="1" source="SBH_y2Kob7DESbsPLoYn-2">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="270" y="810" as="targetPoint" />
+            <mxPoint x="315" y="660" as="targetPoint" />
             <Array as="points">
               <mxPoint x="460" y="836" />
               <mxPoint x="271" y="836" />
@@ -88,7 +88,7 @@
             <mxPoint x="460" y="990" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="SBH_y2Kob7DESbsPLoYn-2" value="" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="SBH_y2Kob7DESbsPLoYn-2" value="越界或障碍" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="377.5" y="860" width="165" height="55" as="geometry" />
         </mxCell>
         <mxCell id="SBH_y2Kob7DESbsPLoYn-6" value="移动，标记 &#39; * &#39;" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=17;" vertex="1" parent="1">
