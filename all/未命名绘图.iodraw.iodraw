@@ -26,7 +26,7 @@
         <mxCell id="awbcUPd3DnaDHaXbxS2p-4" value="输入起点(r,c),&lt;div style=&quot;font-size: 14px;&quot;&gt;障碍物m&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fontSize=14;fontStyle=1" vertex="1" parent="1">
           <mxGeometry x="400" y="150" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="awbcUPd3DnaDHaXbxS2p-6" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="awbcUPd3DnaDHaXbxS2p-6" value="输入m组障碍坐标，标记 &#39; # &#39;" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1" vertex="1" parent="1">
           <mxGeometry x="400" y="260" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
