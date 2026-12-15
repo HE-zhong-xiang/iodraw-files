@@ -103,7 +103,12 @@
         <mxCell id="SBH_y2Kob7DESbsPLoYn-7" value="i++" style="rounded=0;whiteSpace=wrap;html=1;fontSize=20;fontStyle=1" vertex="1" parent="1">
           <mxGeometry x="240" y="990" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="SBH_y2Kob7DESbsPLoYn-9" value="i&amp;lt;=n" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="SBH_y2Kob7DESbsPLoYn-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="SBH_y2Kob7DESbsPLoYn-9">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="107.5" y="615" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SBH_y2Kob7DESbsPLoYn-9" value="i&amp;lt;=n" style="rhombus;whiteSpace=wrap;html=1;fontStyle=1;fontSize=18;" vertex="1" parent="1">
           <mxGeometry x="30" y="982.5" width="155" height="75" as="geometry" />
         </mxCell>
       </root>
