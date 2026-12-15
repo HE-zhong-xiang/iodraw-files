@@ -46,7 +46,7 @@
         <mxCell id="awbcUPd3DnaDHaXbxS2p-10" value="输入指令数n,m&lt;div style=&quot;font-size: 13px;&quot;&gt;个指令&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;labelBorderColor=none;fontStyle=1;fontSize=13;" vertex="1" parent="1">
           <mxGeometry x="400" y="450" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="awbcUPd3DnaDHaXbxS2p-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="awbcUPd3DnaDHaXbxS2p-13" target="awbcUPd3DnaDHaXbxS2p-15">
+        <mxCell id="awbcUPd3DnaDHaXbxS2p-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="awbcUPd3DnaDHaXbxS2p-13" target="awbcUPd3DnaDHaXbxS2p-15">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="awbcUPd3DnaDHaXbxS2p-13" value="i=1，取第i条指令" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=18;" vertex="1" parent="1">
@@ -59,12 +59,6 @@
         </mxCell>
         <mxCell id="awbcUPd3DnaDHaXbxS2p-15" value="" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="345" y="660" width="240" height="165" as="geometry" />
-        </mxCell>
-        <mxCell id="awbcUPd3DnaDHaXbxS2p-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="465" y="680" as="sourcePoint" />
-            <mxPoint x="465" y="845" as="targetPoint" />
-          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
